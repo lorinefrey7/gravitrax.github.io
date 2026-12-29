@@ -1,0 +1,266 @@
+/* BODY */
+body {
+    background-color: #72BE45;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background-color: white;
+    text-align: center;
+    height: 25vh;
+    position: relative;
+}
+
+/* Image de la grande boîte */
+.icone_boite {
+    height: 85%;
+    max-width: 20%;
+    width: auto;
+    object-fit: contain;
+    position: absolute;
+    left: 1%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Logo GraviTrax */
+.logo {
+    position: absolute;
+    width: 38%;
+    height: 90%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0px 4px 10px #5B6369);
+    cursor: pointer;
+}
+
+/* TEXTE BOITE À DROITE */
+.texte_boite {
+    border: 3px solid #72BE45;
+    border-radius: 25px;
+    position: absolute;
+    right: 1%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: fit-content;
+    max-width: 25%;
+    padding: 0 0.5%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* INDEX */
+.grandes_boites {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3%;
+}
+
+.grandes_boites a {
+    width: 30%;
+    text-align: center;
+}
+
+.grandes_boites img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    transition: 0.2s;
+}
+
+.grandes_boites img:hover{
+    transform: scale(1.05);
+    filter: drop-shadow(0px 4px 10px #5B6369);
+    cursor: pointer;
+}
+
+/* TABLEAU PAGE */
+table {
+    width: 98%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 2px solid #5B6369;
+    padding: 18px;
+    text-align: center;
+    font-size: 20px;
+}
+
+th {
+    background-color: #5B6369;
+    color: white;
+    font-size: 22px;
+}
+
+td {
+    background-color: white;
+    color: black;
+    height: 130px;
+}
+
+td img {
+    width: 100%;
+    height: 28vh;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/* COLONNE EMPLACEMENT */
+.emplacement {
+    width: 200px;
+    height: 120px;
+    border: 2px solid black;
+    background-color: transparent;
+    position: relative;
+    margin: auto;
+}
+
+.position-piece {
+    background-color: #72BE45;
+    position: absolute;
+}
+
+/* EMPLACEMENT EXTREME_ORANGE */
+.piece_extreme_1 {
+    width: 140px;
+    height: 120px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_extreme_2 {
+    width: 60px;
+    height: 120px;
+    top: 0px;
+    left: 140px;
+}
+
+/* EMPLACEMENT OBSTACLE_GRÜN */
+.piece_obstacle_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_obstacle_2 {
+    width: 200px;
+    height: 40px;
+    top: 80px;
+    left: 0px;
+}
+
+/* EMPLACEMENT RACE_ROT */
+.piece_race_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_race_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_race_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT SKYTRAX_XXL */
+.piece_skytrax_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_skytrax_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_skytrax_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT EXTENSION_INTERACTION */
+.piece_interaction_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_interaction_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_interaction_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT VERTICAL_QUADRAT */
+.piece_vertical_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_vertical_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_vertical_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
