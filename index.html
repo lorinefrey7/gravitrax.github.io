@@ -12,6 +12,14 @@
         <a href="index.html" class="logo">
             <img src="GraviTrax_Logo.webp" alt="GraviTrax_Logo">
         </a>
+        <div class="recherche">
+            <label class="sr-only" for="recherche-piece">Rechercher une pièce</label>
+            <input id="recherche-piece" type="search" placeholder="Rechercher une pièce..." autocomplete="off">
+            <button id="bouton-recherche" type="button" aria-label="Rechercher">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            </button>
+            <div id="resultats-recherche" class="resultats-recherche" aria-live="polite"></div>
+        </div>
     </header>
 
     <h1> Willkommen auf der Ordnungsseite von unseren Gravitrax Teilen</h1>
@@ -23,5 +31,7 @@
         <a href="Extension_interaction.html"><img src="Grosse_Schachteln/Extension_interaction.jpeg"></a>
         <a href="Vertical_quadrat.html"><img src="Grosse_Schachteln/Vertical_quadrat.jpg"></a>
         
+    </div>
+    <script src="recherche.js"></script>
 </body>
 </html>
