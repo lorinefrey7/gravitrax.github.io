@@ -1,0 +1,126 @@
+/* RECHERCHE DE PIECES (page d'accueil) */
+.recherche {
+    position: absolute; right: 2%; top: 50%; transform: translateY(-50%);
+    width: min(27%, 360px); z-index: 20; display: flex; align-items: center;
+}
+.recherche input {
+    width: 100%; min-width: 0; height: 44px; padding: 0 48px 0 15px;
+    border: 2px solid #5B6369; border-radius: 24px; background: white;
+    color: #222; font-size: 16px; outline: none; box-sizing: border-box;
+}
+.recherche input:focus { 
+    border-color: #72BE45; 
+    box-shadow: 0 0 0 3px rgba(114,190,69,.2); 
+}
+
+.recherche button {
+    position: absolute; 
+    right: 5px; 
+    top: 50%; 
+    transform: translateY(-50%);
+    width: 36px; 
+    height: 36px; 
+    border: 0; 
+    border-radius: 50%;
+    background: #72BE45; 
+    cursor: pointer; 
+    display: grid; 
+    place-items: center;
+}
+
+.recherche button:hover { 
+    background: #5da832;
+}
+
+.recherche button svg {
+    width: 20px; 
+    height: 20px; 
+    fill: none; 
+    stroke: white;
+    stroke-width: 2; 
+    stroke-linecap: round;
+}
+
+.resultats-recherche {
+    display: none; 
+    position: absolute; 
+    top: calc(100% + 8px); 
+    left: 0; 
+    right: 0;
+    max-height: 55vh; 
+    overflow-y: auto; 
+    background: white; 
+    border: 1px solid #c8c8c8;
+    border-radius: 12px; 
+    box-shadow: 0 5px 18px rgba(0,0,0,.18);
+    text-align: left; 
+    color: #222;
+}
+
+.resultats-recherche.visible { 
+    display: block; 
+}
+
+.resultat-recherche {
+    display: block; 
+    padding: 12px 15px; 
+    color: #222; 
+    text-decoration: none;
+    border-bottom: 1px solid #e8e8e8; 
+    font-size: 14px;
+}
+.resultat-recherche:last-child { 
+    border-bottom: 0; 
+}
+
+.resultat-recherche:hover { 
+    background: #f1f8ed; 
+}
+
+.resultat-recherche strong { 
+    display: block; 
+    color: #3e8126; 
+    margin-bottom: 4px; 
+}
+
+.message-recherche { 
+    padding: 13px 15px; 
+    font-size: 14px; 
+}
+
+.sr-only {
+    position: absolute; 
+    width: 1px; 
+    height: 1px; 
+    padding: 0; 
+    margin: -1px;
+    overflow: hidden; 
+    clip: rect(0,0,0,0); 
+    white-space: nowrap; 
+    border: 0;
+}
+
+@media (max-width: 700px) {
+    header { 
+        height: 180px; 
+    }
+
+    .logo { 
+        width: 42%; 
+        height: 65%; 
+        left: 50%; 
+        top: 35%; 
+    }
+
+    .recherche { 
+        width: 92%; 
+        right: 4%; 
+        top: auto; 
+        bottom: 8px; 
+        transform: none; 
+    }
+
+    .recherche input { 
+        height: 38px; 
+    }
+}

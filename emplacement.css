@@ -1,0 +1,132 @@
+/* COLONNE EMPLACEMENT */
+.emplacement {
+    width: 200px;
+    height: 120px;
+    border: 2px solid black;
+    background-color: transparent;
+    position: relative;
+    margin: auto;
+}
+
+.position-piece {
+    background-color: #72BE45;
+    position: absolute;
+}
+
+/* EMPLACEMENT EXTREME_ORANGE */
+.piece_extreme_1 {
+    width: 140px;
+    height: 120px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_extreme_2 {
+    width: 60px;
+    height: 120px;
+    top: 0px;
+    left: 140px;
+}
+
+/* EMPLACEMENT OBSTACLE_GRÜN */
+.piece_obstacle_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_obstacle_2 {
+    width: 200px;
+    height: 40px;
+    top: 80px;
+    left: 0px;
+}
+
+/* EMPLACEMENT RACE_ROT */
+.piece_race_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_race_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_race_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT SKYTRAX_XXL */
+.piece_skytrax_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_skytrax_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_skytrax_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT EXTENSION_INTERACTION */
+.piece_interaction_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_interaction_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_interaction_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+/* EMPLACEMENT VERTICAL_QUADRAT */
+.piece_vertical_1 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_vertical_2 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
+
+.piece_vertical_3 {
+    width: 200px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+}
